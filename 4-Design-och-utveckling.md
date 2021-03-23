@@ -15,6 +15,8 @@ som kan utvecklas och testas var för sig.
 
 Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men också **passa för en kommande design av koden.**
 
+![Ansvarsfördelning 1](https://github.com/nibras99/TestProjekt/blob/main/wiki-files/Ansvar1.png)
+
 ### Fil-beroenden
 Filer (och paket) för kod är i analogi med arkitekturen (ger sårbarhet)
 
