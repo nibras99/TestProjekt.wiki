@@ -17,6 +17,8 @@ Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men o
 
 ![Ansvarsfördelning 1](https://github.com/nibras99/TestProjekt/blob/main/wiki-files/Ansvar1.png)
 
+![Ansvarsfördelning 2](https://github.com/nibras99/TestProjekt/blob/main/wiki-files/Ansvar2.png)
+
 ### Fil-beroenden
 Filer (och paket) för kod är i analogi med arkitekturen (ger sårbarhet)
 
