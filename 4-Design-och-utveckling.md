@@ -13,6 +13,8 @@ Här beskrivs kod och kodmoduler, förslag på ansvarsområden för utvecklare, 
 Innan design av källkoden börjar så är det bra att funderas på hur ansvars- och arbetsfördelning mellan de olika utvecklare kan se ut. Önskan är att ha separerade kod-moduler (liten koppling mellan moduler och hög inkapsling)
 som kan utvecklas och testas var för sig.
 
+Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men också **passa för en kommande design av koden.**
+
 ### Fil-beroenden
 Filer (och paket) för kod är i analogi med arkitekturen (ger sårbarhet)
 
